@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- The page may not send data anywhere. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Synesthetic Party</title>
+<link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/index-DpRYmig8.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DCN6pD9S.css">
+</head>
+<body>
+<canvas id="room"></canvas>
+
+<section id="intro">
+  <h1>First breath</h1>
+  <p>Something is asleep in the dark. Music wakes it. Move the mouse to walk: up brings you closer. Go slowly, or you will scare it.</p>
+  <div class="row"><button id="begin" class="main">Wake it with music</button><button id="quiet">Enter in silence</button></div>
+</section>
+
+<aside id="panel">
+  <label>Music
+    <select id="music"><option value="none">Silence</option><option value="track">Built-in track</option><option value="song">Your own song…</option><option value="mic">Microphone</option></select></label>
+  <label>Volume <input id="volume" type="range" min="0" max="1" step="0.01" value="0.75"></label>
+  <label>Visitor
+    <select id="sight"><option value="mouse">Your mouse</option><option value="webcam">You, by webcam</option><option value="wander">Someone wandering</option><option value="none">Nobody</option></select></label>
+  <label>View
+    <select id="view"><option value="visitor">Whole wall</option><option value="close">Up close</option><option value="side">From the side</option></select></label>
+  <label>Body
+    <select id="body"><option value="today">Like today’s screens, 30 cm</option><option value="dream">Dream body, 1 metre</option></select></label>
+  <h2>Character</h2>
+  <label>Shyness <input id="shyness" type="range" min="0" max="1" step="0.01"></label>
+  <label>Curiosity <input id="curiosity" type="range" min="0" max="1" step="0.01"></label>
+  <label>Passion <input id="passion" type="range" min="0" max="1" step="0.01"></label>
+  <h2>Mood</h2>
+  <div class="meter">Awake <span><i id="m-awake"></i></span></div>
+  <div class="meter">Interest <span><i id="m-interest"></i></span></div>
+  <div class="meter">Trust <span><i id="m-trust"></i></span></div>
+  <div class="meter">Fright <span><i id="m-fright"></i></span></div>
+  <div class="row"><button id="break">Break 5 motors</button><button id="stop">Emergency stop</button></div>
+  <p class="keys">H hides this panel. Esc stops the wall.</p>
+</aside>
+<p id="message" role="status"></p>
+<input id="song" type="file" accept="audio/*" hidden>
+</body>
+</html>
