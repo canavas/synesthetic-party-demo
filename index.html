@@ -7,15 +7,15 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Synesthetic Party</title>
 <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-B2N0v1I6.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-B9mrcGio.css">
+  <script type="module" crossorigin src="./assets/index-F-t2MaMM.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Fdy_cNOa.css">
 </head>
 <body>
 <canvas id="room"></canvas>
 
 <section id="intro">
-  <h1>First breath</h1>
-  <p>Something is asleep in the dark. Music wakes it. Move the mouse to walk: up brings you closer. Go slowly, or you will scare it. The music paints the wall, and your body and its trail are woven into it. With a webcam, it sees your whole body.</p>
+  <h1>The creature</h1>
+  <p>Something is asleep in the dark. Music wakes it. Move the mouse to walk: up brings you closer. It is old, immense, and patient. Stay, keep still, and it may call you. The music paints the wall, and your body and its trail are woven into it. With a webcam, it sees your whole body.</p>
   <p class="warning">Contains moving patterns and changing lights. Do not watch it if flashing lights can affect you.</p>
   <div class="row"><button id="begin" class="main">Wake it with music</button><button id="quiet">Enter in silence</button></div>
 </section>
@@ -35,13 +35,16 @@
   <label>Body
     <select id="body"><option value="fast">25 cm panels, fast</option><option value="small">16 cm panels, slower</option></select></label>
   <h2>Character</h2>
+  <label>Soul <select id="soul"></select></label>
   <label>Shyness <input id="shyness" type="range" min="0" max="1" step="0.01"></label>
   <label>Curiosity <input id="curiosity" type="range" min="0" max="1" step="0.01"></label>
   <label>Passion <input id="passion" type="range" min="0" max="1" step="0.01"></label>
   <h2>Mood</h2>
+  <p id="state"></p>
   <div class="meter">Awake <span><i id="m-awake"></i></span></div>
   <div class="meter">Interest <span><i id="m-interest"></i></span></div>
   <div class="meter">Trust <span><i id="m-trust"></i></span></div>
+  <div class="meter">Knows you <span><i id="m-known"></i></span></div>
   <div class="meter">Fright <span><i id="m-fright"></i></span></div>
   <div class="row"><button id="break">Break 20 motors</button><button id="stop">Emergency stop</button></div>
   <p class="keys">N shows another image. H hides this panel. Esc stops the wall.</p>
