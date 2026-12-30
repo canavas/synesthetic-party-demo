@@ -7,15 +7,16 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Synesthetic Party</title>
 <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-F-t2MaMM.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Fdy_cNOa.css">
+  <script type="module" crossorigin src="./assets/index-DG4Kr-U7.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-J92PHJmA.css">
 </head>
 <body>
 <canvas id="room"></canvas>
 
 <section id="intro">
   <h1>The creature</h1>
-  <p>Something is asleep in the dark. Music wakes it. Move the mouse to walk: up brings you closer. It is old, immense, and patient. Stay, keep still, and it may call you. The music paints the wall, and your body and its trail are woven into it. With a webcam, it sees your whole body.</p>
+  <p>Something is asleep in the dark. Music wakes it. Move the mouse to walk: up brings you closer. The music paints the wall, and your body and its trail are woven into it. With a webcam, it sees your whole body.</p>
+  <p>It can have two souls. Dance with First breath first. Then press S, or the button below the wall, and meet Cthulhu: keep still, and it comes to you.</p>
   <p class="warning">Contains moving patterns and changing lights. Do not watch it if flashing lights can affect you.</p>
   <div class="row"><button id="begin" class="main">Wake it with music</button><button id="quiet">Enter in silence</button></div>
 </section>
@@ -47,8 +48,9 @@
   <div class="meter">Knows you <span><i id="m-known"></i></span></div>
   <div class="meter">Fright <span><i id="m-fright"></i></span></div>
   <div class="row"><button id="break">Break 20 motors</button><button id="stop">Emergency stop</button></div>
-  <p class="keys">N shows another image. H hides this panel. Esc stops the wall.</p>
+  <p class="keys">S changes its soul. N shows another image. H hides this panel. Esc stops the wall.</p>
 </aside>
+<div id="souls" role="group" aria-label="Soul"></div>
 <p id="message" role="status"></p>
 <input id="song" type="file" accept="audio/*" hidden>
 </body>
